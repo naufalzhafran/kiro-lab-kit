@@ -1,0 +1,22 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Block risky shell commands",
+      "description": "Runs scripts/check-cmd.sh before every shell command. Exit 1 blocks it.",
+      "trigger": "PreToolUse",
+      "matcher": "shell",
+      "action": { "type": "command", "command": "./scripts/check-cmd.sh" },
+      "enabled": false
+    },
+    {
+      "name": "Test after every write",
+      "description": "Runs the backend tests after the agent writes a file.",
+      "trigger": "PostToolUse",
+      "matcher": "write",
+      "action": { "type": "command", "command": "mvn -q -f backend/pom.xml test" },
+      "timeout": 180,
+      "enabled": false
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+# backend
+backend/target/
+*.db
+# frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+# editors
+.idea/
+*.iml
+.vscode/
+.DS_Store

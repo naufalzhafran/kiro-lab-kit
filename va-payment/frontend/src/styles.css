@@ -1,0 +1,30 @@
+:root {
+  --ink: #11302b; --teal: #125850; --mint: #c9f2d7; --muted: #6a7b77; --line: #dde4e2; --bg: #f2f5f4;
+  --red: #c8102e; --green: #1e8e5a; --amber: #c77700;
+  font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; color: var(--ink);
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); }
+a { color: var(--teal); }
+.top { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; padding: 12px 20px; background: var(--teal); }
+.top a, .top button.link { color: #fff; text-decoration: none; margin-left: 16px; font: inherit; }
+.top a.active { text-decoration: underline; }
+.brand { font-weight: 700; margin-left: 0 !important; } .brand span { font-weight: 400; opacity: .8; }
+button.link { background: none; border: 0; cursor: pointer; }
+main { max-width: 960px; margin: 24px auto; padding: 0 16px; }
+footer { text-align: center; padding: 24px; font-size: 13px; }
+.card { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 24px; }
+.card.narrow { max-width: 480px; margin: 0 auto; }
+h1 { font-size: 24px; margin: 0 0 12px; } h2 { font-size: 18px; margin-top: 24px; }
+form { display: grid; gap: 12px; } form.row { display: flex; }
+label { display: grid; gap: 4px; font-weight: 600; font-size: 14px; } label.inline { display: inline-flex; align-items: center; gap: 8px; margin: 8px 0; }
+input, select { font: inherit; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; font-weight: 400; }
+button, .button { font: inherit; font-weight: 600; background: var(--teal); color: #fff; border: 0; border-radius: 8px; padding: 9px 16px; cursor: pointer; text-decoration: none; }
+.row { display: flex; gap: 12px; align-items: center; justify-content: space-between; }
+table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--line); font-size: 14px; }
+.mono { font-family: ui-monospace, Menlo, monospace; }
+.muted { color: var(--muted); } .error { color: var(--red); } .ok { color: var(--green); }
+.badge { font-size: 12px; font-weight: 700; padding: 3px 8px; border-radius: 999px; background: var(--bg); }
+.badge.PAID { background: #e3f3ea; color: var(--green); } .badge.PENDING { background: #fdf1de; color: #8a5300; } .badge.EXPIRED { background: #fbeaed; color: var(--red); }
+.instructions { background: var(--bg); border-radius: 8px; padding: 4px 16px; }
