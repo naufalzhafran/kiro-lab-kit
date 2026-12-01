@@ -3,8 +3,6 @@
 The hands-on projects for the two-day training. Each folder is its own project with its own README:
 open that folder in Kiro IDE, not this root.
 
-The Day 2 capstone (Agent Arena) is in its own repo.
-
 All data here is dummy.
 
 ## What's in the kit
